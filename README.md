@@ -87,6 +87,7 @@ I'm passionate about building intelligent systems that combine hardware and soft
 - Yosys Synthesis
 - OpenROAD
 - LibreLane RTL-to-GDS
+- Cadence
 
 </td>
 </tr>
@@ -212,16 +213,6 @@ Digital signal processing for EEG-based stress and relaxation analysis using MAT
 <br/><br/>
 
 <img width="70%" src="https://streak-stats.demolab.com?user=oye-ahmad&theme=tokyonight&hide_border=true" />
-
-</div>
-
----
-
-## 📈 Contribution Graph
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=oye-ahmad&theme=tokyo-night&hide_border=true&area=true" width="100%"/>
 
 </div>
 
