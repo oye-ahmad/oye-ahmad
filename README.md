@@ -1,17 +1,12 @@
 <div align="center">
-
-<img src="./engineering-banner.gif" alt="Ahmad — Computer Engineering. A rotating wireframe sphere above a perspective grid." width="100%" />
-
+<img src="./engineering-banner.gif" alt="Ahmad — Computer Engineering, with an animated wireframe sphere" width="100%" />
+<img src="./engineering-focus.svg" alt="Engineering focus: Robotics, Embedded, Digital design, and AI and signals" width="100%" />
+<br />
 <a href="https://github.com/oye-ahmad"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 <a href="https://www.linkedin.com/in/ahmad-raza59/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:cyberahmad1657@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Ahmad" /></a>
-
-<br /><br />
-
-[About](#about) · [Projects](#projects) · [Toolkit](#toolkit) · [GitHub activity](#github-activity)
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Robotics+%26+Autonomous+Systems;Embedded+Engineering;Digital+Design+%26+VLSI;AI+%26+Signal+Processing" alt="Rotating list of engineering interests" />
-
+<br />
+<a href="#about">About</a> · <a href="#projects">Projects</a> · <a href="#toolkit">Toolkit</a> · <a href="#github-activity">GitHub activity</a>
 </div>
 
 ## About
@@ -24,6 +19,11 @@ I'm **Ahmad**, a Computer Engineering student at **UET Taxila, Pakistan**. I enj
 - **Interested in** computer vision, machine learning and EEG signal processing
 
 ## Projects
+
+<div align="center">
+<a href="https://github.com/oye-ahmad/UAV_SWARM"><img src="./uav-project.svg" width="49%" alt="UAV Swarm repository" /></a>
+<a href="https://github.com/oye-ahmad/Boustrophedon-Coverage-Algorithm-with-obstacles"><img src="./coverage-project.svg" width="49%" alt="Boustrophedon Coverage repository" /></a>
+</div>
 
 | Project | What I worked on |
 | --- | --- |
@@ -82,8 +82,6 @@ Computer vision with OpenCV, machine learning and digital filtering.
 ---
 
 <div align="center">
-
-**Interested in collaborating on robotics or hardware projects?**  
-[Connect on LinkedIn](https://www.linkedin.com/in/ahmad-raza59/) · [Send me an email](mailto:cyberahmad1657@gmail.com)
-
+<strong>Interested in collaborating on robotics or hardware projects?</strong><br />
+<a href="https://www.linkedin.com/in/ahmad-raza59/">Connect on LinkedIn</a> · <a href="mailto:cyberahmad1657@gmail.com">Send me an email</a>
 </div>
